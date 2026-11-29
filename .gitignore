@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+fortinet_autologin.log
+*.log
+.DS_Store
