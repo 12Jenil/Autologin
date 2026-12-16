@@ -1,0 +1,15 @@
+[Unit]
+Description=Fortinet captive portal auto-login
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Edit these paths to match your install location
+WorkingDirectory=/opt/fortinet-autologin
+ExecStart=/opt/fortinet-autologin/.venv/bin/python /opt/fortinet-autologin/fortinet_autologin.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.fortinet.autologin</string>
+    <key>ProgramArguments</key>
+    <array>
+        <!-- Edit these paths to match your install location -->
+        <string>/Users/YOURNAME/fortinet-autologin/.venv/bin/python</string>
+        <string>/Users/YOURNAME/fortinet-autologin/fortinet_autologin.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/YOURNAME/fortinet-autologin</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/fortinet-autologin.out</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/fortinet-autologin.err</string>
+</dict>
+</plist>
