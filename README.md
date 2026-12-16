@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fortinet AutoLogin
 
 A small Python script that keeps you logged in to a **Fortinet (FortiGate) captive portal**. It checks internet connectivity every 60 seconds, and when the connection is down it logs in to the portal automatically.
@@ -128,3 +129,7 @@ Use only on networks you are authorized to access, with your own credentials, an
 ## License
 
 MIT, see [LICENSE](LICENSE).
+=======
+# Autologin
+Wifi auto login code.
+>>>>>>> 8e14da179c1275b2c7cd33c8cdb87764a5f9dfb8
