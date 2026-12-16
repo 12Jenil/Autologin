@@ -12,8 +12,8 @@ logging.basicConfig(
 
 CHECK_INTERVAL = 60  # seconds
 
-USERNAME = "user"
-PASSWORD = "pwd"
+USERNAME = "user" # please provide your cridentials
+PASSWORD = "pwd"  # please provide your cridentials
 
 CHECK_URL = "http://neverssl.com/"
 VERIFY_URL = "http://connectivitycheck.gstatic.com/generate_204"
